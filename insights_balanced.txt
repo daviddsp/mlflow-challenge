@@ -1,0 +1,31 @@
+
+📊 INSIGHTS DE BENCHMARKS BALANCEADOS
+====================================
+
+🎯 Equipos analizados: 67
+🔀 Train/Test Split: 46/21
+📈 Patrones problemáticos detectados: 24 (35.8%)
+
+📊 Distribución BALANCEADA por categorías:
+enhanced_categoria
+Needs Focus         24
+Elite performers    23
+Good performers     17
+Fair performers      3
+
+🔍 Principales problemas detectados:
+- PRs grandes con revisión superficial
+- Desarrollo lento pero deploy eficiente  
+- Revisión ineficiente (más larga que desarrollo)
+- Baja frecuencia de deploy
+
+🎯 Métricas del modelo (evaluadas en test set):
+- Silhouette Score: 0.353
+- Calinski-Harabasz Score: 64.322
+- Inertia: 80.534
+
+💡 Mejoras implementadas:
+- Clasificación balanceada por percentiles
+- Train/Test split estratificado
+- Penalizaciones por patrones problemáticos
+- Evaluación en conjunto de prueba

@@ -1,0 +1,23 @@
+
+📊 INSIGHTS DE BENCHMARKS INDUSTRIALES
+====================================
+
+🎯 Equipos analizados: 67
+📈 Patrones problemáticos detectados: 3 (4.5%)
+
+📊 Distribución por categorías:
+enhanced_categoria
+Elite performers    34
+Good performers     27
+Needs Focus          3
+Fair performers      3
+
+🔍 Principales problemas detectados:
+- PRs grandes con revisión superficial
+- Desarrollo lento pero deploy eficiente  
+- Revisión ineficiente (más larga que desarrollo)
+
+🎯 Métricas del modelo:
+- Silhouette Score: 0.455
+- Calinski-Harabasz Score: 52.175
+- Inertia: 96.139

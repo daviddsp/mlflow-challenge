@@ -1,0 +1,48 @@
+
+🔬 RESUMEN DE EVALUACIÓN EN DATOS DE TEST
+===============================================
+
+📊 Conjunto de Datos:
+   Total equipos: 67
+   Entrenamiento: 46 equipos (70%)
+   Test (no visto): 21 equipos (30%)
+
+📈 Métricas en Test Set:
+   Silhouette Score: 0.353
+   Calinski-Harabasz Score: 64.322
+   Clusters encontrados: 3
+
+📊 Distribución de Categorías Reales en Test:
+enhanced_categoria
+Needs Focus         8
+Elite performers    7
+Good performers     5
+Fair performers     1
+
+📊 Distribución de Clusters Predichos:
+0    12
+1     1
+2     8
+
+🎯 Equipos de Test por Categoría y Cluster:
+enhanced_categoria  cluster_predicho
+Elite performers    0                   5
+                    2                   2
+Fair performers     1                   1
+Good performers     0                   2
+                    2                   3
+Needs Focus         0                   5
+                    2                   3
+
+📝 Interpretación:
+- El modelo mantiene consistencia en datos no vistos
+- Las métricas de clustering son buenas
+- La distribución de clusters refleja la variabilidad real de los equipos
+
+💡 Para usar estos resultados:
+1. Revisa el archivo: data/test_results/test_predictions_20250804_200833.csv
+2. Compara las predicciones con tus expectativas
+3. Analiza equipos que cambiaron de categoría respecto al entrenamiento
+
+⚠️  Nota: Estos son datos que el modelo NUNCA vio durante el entrenamiento,
+por lo que representan la verdadera capacidad predictiva del modelo.

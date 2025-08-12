@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  mlflow_knn:
+    build: .
+    container_name: mlflow_knn
+    ports:
+      - "5500:5000"  # MLflow UI
+      - "8050:8050"  # Dashboard
+    environment:
+      - MLFLOW_TRACKING_URI=file:/app/mlruns
+    volumes:
+      - .:/app            # Monta todo el código local
+      - ./data:/app/data  # Datos y resultados
+      - ./mlruns:/app/mlruns  # Experimentos MLflow
+    command: >
+      bash -c "mlflow ui --host 0.0.0.0 --port 5000 &
+               python /app/train_balanced_mlflow.py &&
+               python /app/dashboard_enhanced.py --host 0.0.0.0 --port 8050"

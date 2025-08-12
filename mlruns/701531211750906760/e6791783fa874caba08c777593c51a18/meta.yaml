@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/abrahamsolorzanopenaloza/emprendimiento/mlflow-projects/mlruns/701531211750906760/e6791783fa874caba08c777593c51a18/artifacts
+end_time: 1754328235038
+entry_point_name: ''
+experiment_id: '701531211750906760'
+lifecycle_stage: active
+run_id: e6791783fa874caba08c777593c51a18
+run_name: clustering_benchmarks_final_20250804_192353
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754328233248
+status: 3
+tags: []
+user_id: abrahamsolorzanopenaloza
